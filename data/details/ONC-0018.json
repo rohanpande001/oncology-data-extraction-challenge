@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0018",
+  "patient_name": "Farhan Sharma",
+  "cancer_type": "Breast Cancer",
+  "dob": "1992-04-26",
+  "drug_name": "Capecitabine",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-24T05:30:00Z",
+  "mrn": "DEMO-MRN-580018",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Arjun Rao",
+  "primary_payer": "Harbor Mutual",
+  "plan_name": "Essential HMO",
+  "member_id": "SYN-MEM-900222",
+  "diagnosis_code": "C50.919",
+  "planned_dos": "2027-01-24",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0008",
+  "patient_name": "Kavya Joshi",
+  "cancer_type": "Acute Myeloid Leukemia",
+  "dob": "1964-10-24",
+  "drug_name": "Azacitidine",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-22T13:30:00Z",
+  "mrn": "DEMO-MRN-580008",
+  "clinic": "Northstar Oncology • Mumbai",
+  "treating_provider": "Dr. Arjun Rao",
+  "primary_payer": "Harbor Mutual",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900092",
+  "diagnosis_code": "C92.00",
+  "planned_dos": "2026-12-25",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

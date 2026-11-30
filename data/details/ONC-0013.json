@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0013",
+  "patient_name": "Nikhil Thomas",
+  "cancer_type": "Ovarian Cancer",
+  "dob": "1957-01-25",
+  "drug_name": "Paclitaxel",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-23T09:30:00Z",
+  "mrn": "DEMO-MRN-580013",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Arjun Rao",
+  "primary_payer": null,
+  "plan_name": null,
+  "member_id": null,
+  "diagnosis_code": "C56.9",
+  "planned_dos": "2027-01-09",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Payer information pending confirmation. Do not infer missing values.",
+  "is_demo": true
+}

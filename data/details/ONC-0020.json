@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0020",
+  "patient_name": "Vikram Bose",
+  "cancer_type": "Prostate Cancer",
+  "dob": "1964-10-21",
+  "drug_name": "Leuprolide",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-24T13:30:00Z",
+  "mrn": "DEMO-MRN-580020",
+  "clinic": "Northstar Oncology • Mumbai",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900248",
+  "diagnosis_code": "C61",
+  "planned_dos": "2027-01-30",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-42893",
+  "authorization_valid_until": "2027-03-07",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

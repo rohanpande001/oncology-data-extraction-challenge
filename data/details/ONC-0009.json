@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0009",
+  "patient_name": "Arjun Verma",
+  "cancer_type": "Melanoma",
+  "dob": "1971-01-08",
+  "drug_name": "Pembrolizumab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-22T17:30:00Z",
+  "mrn": "DEMO-MRN-580009",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Ethan Malik",
+  "primary_payer": "Evergreen Assurance",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900105",
+  "diagnosis_code": "C43.9",
+  "planned_dos": "2026-12-28",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

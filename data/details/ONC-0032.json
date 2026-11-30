@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0032",
+  "patient_name": "Naina Joshi",
+  "cancer_type": "Breast Cancer",
+  "dob": "1964-10-18",
+  "drug_name": "Pertuzumab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-26T13:30:00Z",
+  "mrn": "DEMO-MRN-580032",
+  "clinic": "Northstar Oncology • Mumbai",
+  "treating_provider": "Dr. Leena Bose",
+  "primary_payer": null,
+  "plan_name": null,
+  "member_id": null,
+  "diagnosis_code": "C50.919",
+  "planned_dos": "2027-01-05",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Payer information pending confirmation. Do not infer missing values.",
+  "is_demo": true
+}

@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0007",
+  "patient_name": "Ishaan Banerjee",
+  "cancer_type": "Colorectal Cancer",
+  "dob": "1957-07-13",
+  "drug_name": "Oxaliplatin",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-22T09:30:00Z",
+  "mrn": "DEMO-MRN-580007",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Leena Bose",
+  "primary_payer": "Pioneer Health Plan",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900079",
+  "diagnosis_code": "C18.9",
+  "planned_dos": "2026-12-22",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-42282",
+  "authorization_valid_until": "2027-03-16",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

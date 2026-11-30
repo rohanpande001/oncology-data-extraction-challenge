@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0037",
+  "patient_name": "Maya Thomas",
+  "cancer_type": "Ovarian Cancer",
+  "dob": "1957-01-19",
+  "drug_name": "Paclitaxel",
+  "authorization_required": "No",
+  "last_updated": "2026-11-27T09:30:00Z",
+  "mrn": "DEMO-MRN-580037",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Leena Bose",
+  "primary_payer": "Pioneer Health Plan",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900469",
+  "diagnosis_code": "C56.9",
+  "planned_dos": "2027-01-20",
+  "authorization_status": "Not Required",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

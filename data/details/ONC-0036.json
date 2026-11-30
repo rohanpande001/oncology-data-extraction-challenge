@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0036",
+  "patient_name": "Ira Das",
+  "cancer_type": "Pancreatic Cancer",
+  "dob": "1992-10-08",
+  "drug_name": "Nab-paclitaxel",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-27T05:30:00Z",
+  "mrn": "DEMO-MRN-580036",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900456",
+  "diagnosis_code": "C25.9",
+  "planned_dos": "2027-01-17",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

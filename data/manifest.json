@@ -1,0 +1,6 @@
+{
+  "version": "2026-11-30",
+  "total_records": 48,
+  "notice": "Fictional training data. Not a real clinical system.",
+  "detail_pattern": "data/details/{patient_id}.json"
+}

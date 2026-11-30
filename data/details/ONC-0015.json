@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0015",
+  "patient_name": "Ritika Khan",
+  "cancer_type": "Acute Myeloid Leukemia",
+  "dob": "1971-07-20",
+  "drug_name": "Azacitidine",
+  "authorization_required": "No",
+  "last_updated": "2026-11-23T17:30:00Z",
+  "mrn": "DEMO-MRN-580015",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900183",
+  "diagnosis_code": "C92.00",
+  "planned_dos": "2027-01-15",
+  "authorization_status": "Not Required",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

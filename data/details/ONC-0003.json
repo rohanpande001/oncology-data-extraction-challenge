@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0003",
+  "patient_name": "Kabir Jain",
+  "cancer_type": "Prostate Cancer",
+  "dob": "1971-07-23",
+  "drug_name": "Leuprolide",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-21T17:30:00Z",
+  "mrn": "DEMO-MRN-580003",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Arjun Rao",
+  "primary_payer": "Harbor Mutual",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900027",
+  "diagnosis_code": "C61",
+  "planned_dos": "2026-12-10",
+  "authorization_status": "Not Started",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

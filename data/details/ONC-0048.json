@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0048",
+  "patient_name": "Vivaan Shah",
+  "cancer_type": "Non-Hodgkin Lymphoma",
+  "dob": "1992-10-05",
+  "drug_name": "Rituximab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-29T05:30:00Z",
+  "mrn": "DEMO-MRN-580048",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Arjun Rao",
+  "primary_payer": "Harbor Mutual",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900612",
+  "diagnosis_code": "C85.90",
+  "planned_dos": "2026-12-23",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-44209",
+  "authorization_valid_until": "2027-03-28",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

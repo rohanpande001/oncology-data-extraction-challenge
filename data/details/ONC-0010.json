@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0010",
+  "patient_name": "Sana Sethi",
+  "cancer_type": "Non-Hodgkin Lymphoma",
+  "dob": "1978-04-19",
+  "drug_name": "Bendamustine",
+  "authorization_required": "No",
+  "last_updated": "2026-11-22T21:30:00Z",
+  "mrn": "DEMO-MRN-580010",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Essential HMO",
+  "member_id": "SYN-MEM-900118",
+  "diagnosis_code": "C85.90",
+  "planned_dos": "2026-12-31",
+  "authorization_status": "Not Required",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

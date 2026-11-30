@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0021",
+  "patient_name": "Sanya Chopra",
+  "cancer_type": "Colorectal Cancer",
+  "dob": "1971-01-05",
+  "drug_name": "Oxaliplatin",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-24T17:30:00Z",
+  "mrn": "DEMO-MRN-580021",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900261",
+  "diagnosis_code": "C18.9",
+  "planned_dos": "2027-02-02",
+  "authorization_status": "Not Started",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0022",
+  "patient_name": "Varun Patel",
+  "cancer_type": "Acute Myeloid Leukemia",
+  "dob": "1978-04-16",
+  "drug_name": "Azacitidine",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-24T21:30:00Z",
+  "mrn": "DEMO-MRN-580022",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Leena Bose",
+  "primary_payer": "Pioneer Health Plan",
+  "plan_name": "Essential HMO",
+  "member_id": "SYN-MEM-900274",
+  "diagnosis_code": "C92.00",
+  "planned_dos": "2026-12-06",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-42987",
+  "authorization_valid_until": "2027-03-11",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

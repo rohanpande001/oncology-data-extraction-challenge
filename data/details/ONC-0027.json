@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0027",
+  "patient_name": "Mira Jain",
+  "cancer_type": "Prostate Cancer",
+  "dob": "1971-07-17",
+  "drug_name": "Leuprolide",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-25T17:30:00Z",
+  "mrn": "DEMO-MRN-580027",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Leena Bose",
+  "primary_payer": "Pioneer Health Plan",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900339",
+  "diagnosis_code": "C61",
+  "planned_dos": "2026-12-21",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

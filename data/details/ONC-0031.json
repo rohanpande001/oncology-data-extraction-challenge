@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0031",
+  "patient_name": "Reyansh Banerjee",
+  "cancer_type": "Non-Hodgkin Lymphoma",
+  "dob": "1957-07-07",
+  "drug_name": "Rituximab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-26T09:30:00Z",
+  "mrn": "DEMO-MRN-580031",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900391",
+  "diagnosis_code": "C85.90",
+  "planned_dos": "2027-01-02",
+  "authorization_status": "Not Started",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0035",
+  "patient_name": "Jai Kapoor",
+  "cancer_type": "Non-Small Cell Lung Cancer",
+  "dob": "1985-07-24",
+  "drug_name": "Pemetrexed",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-27T01:30:00Z",
+  "mrn": "DEMO-MRN-580035",
+  "clinic": "Northstar Oncology • Mumbai",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900443",
+  "diagnosis_code": "C34.90",
+  "planned_dos": "2027-01-14",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-43598",
+  "authorization_valid_until": "2027-04-06",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

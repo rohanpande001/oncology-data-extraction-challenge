@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0012",
+  "patient_name": "Riya Das",
+  "cancer_type": "Pancreatic Cancer",
+  "dob": "1992-10-14",
+  "drug_name": "Gemcitabine",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-23T05:30:00Z",
+  "mrn": "DEMO-MRN-580012",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Leena Bose",
+  "primary_payer": "Pioneer Health Plan",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900144",
+  "diagnosis_code": "C25.9",
+  "planned_dos": "2027-01-06",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-42517",
+  "authorization_valid_until": "2027-03-26",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

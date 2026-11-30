@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0019",
+  "patient_name": "Neha Iyer",
+  "cancer_type": "Multiple Myeloma",
+  "dob": "1957-07-10",
+  "drug_name": "Lenalidomide",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-24T09:30:00Z",
+  "mrn": "DEMO-MRN-580019",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Ethan Malik",
+  "primary_payer": "Evergreen Assurance",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900235",
+  "diagnosis_code": "C90.00",
+  "planned_dos": "2027-01-27",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-42846",
+  "authorization_valid_until": "2027-03-05",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

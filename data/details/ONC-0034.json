@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0034",
+  "patient_name": "Pooja Sethi",
+  "cancer_type": "Prostate Cancer",
+  "dob": "1978-04-13",
+  "drug_name": "Leuprolide",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-26T21:30:00Z",
+  "mrn": "DEMO-MRN-580034",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Ethan Malik",
+  "primary_payer": "Evergreen Assurance",
+  "plan_name": "Essential HMO",
+  "member_id": "SYN-MEM-900430",
+  "diagnosis_code": "C61",
+  "planned_dos": "2027-01-11",
+  "authorization_status": "Expired",
+  "authorization_number": "PA-26-43551",
+  "authorization_valid_until": "2027-04-04",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0016",
+  "patient_name": "Aditya Menon",
+  "cancer_type": "Melanoma",
+  "dob": "1978-10-04",
+  "drug_name": "Ipilimumab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-23T21:30:00Z",
+  "mrn": "DEMO-MRN-580016",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900196",
+  "diagnosis_code": "C43.9",
+  "planned_dos": "2027-01-18",
+  "authorization_status": "Expired",
+  "authorization_number": "PA-26-42705",
+  "authorization_valid_until": "2027-04-03",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

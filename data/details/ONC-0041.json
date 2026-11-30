@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0041",
+  "patient_name": "Om Malhotra",
+  "cancer_type": "Prostate Cancer",
+  "dob": "1985-01-09",
+  "drug_name": "Leuprolide",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-28T01:30:00Z",
+  "mrn": "DEMO-MRN-580041",
+  "clinic": "Northstar Oncology • Mumbai",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900521",
+  "diagnosis_code": "C61",
+  "planned_dos": "2027-02-01",
+  "authorization_status": "Pending",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}
