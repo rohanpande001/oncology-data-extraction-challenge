@@ -1,16 +1,19 @@
 (() => {
   'use strict';
   const $ = (selector) => document.querySelector(selector);
-  const state = { records: [], filtered: [], page: 1, pageSize: 10, search: '', cancer: 'all', auth: 'all', sort: 'patient_id', asc: true };
+  const PAGE_SIZE = 20; // 48 patients fit in 3 pages
+  const state = { records: [], filtered: [], page: 1, pageSize: PAGE_SIZE, search: '', cancer: 'all', auth: 'all', appt: 'all', sort: 'patient_id', asc: true };
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const formatDob = iso => { if (!iso) return '—'; const [y,m,d] = iso.split('-');return `${d} ${new Date(Number(y),Number(m)-1,Number(d)).toLocaleString('en-GB',{month:'short'})} ${y}`; };
+  const formatAppt = formatDob;
   const detailUrl = id => `patient.html?id=${encodeURIComponent(id)}`;
   function render() {
     let r = state.records.filter(x => {
       const q = state.search.toLowerCase();
       return (state.cancer === 'all' || x.cancer_type === state.cancer)
         && (state.auth === 'all' || x.authorization_required === state.auth)
-        && (!q || [x.patient_id,x.patient_name,x.cancer_type,x.drug_name,x.dob].some(v => String(v ?? '').toLowerCase().includes(q)));
+        && (state.appt === 'all' || x.appointment_date === state.appt)
+        && (!q || [x.patient_id,x.patient_name,x.cancer_type,x.drug_name,x.dob,x.appointment_date,formatAppt(x.appointment_date)].some(v => String(v ?? '').toLowerCase().includes(q)));
     });
     r.sort((a,b)=>{const x=String(a[state.sort]??''),y=String(b[state.sort]??'');const c=x.localeCompare(y,undefined,{numeric:true,sensitivity:'base'});return state.asc?c:-c;});
     state.filtered = r;
@@ -18,7 +21,7 @@
     state.page = Math.min(Math.max(1,state.page),totalPages);
     const view = r.slice((state.page-1)*state.pageSize,state.page*state.pageSize);
     $('#tableCount').textContent = r.length;
-    $('#patientBody').innerHTML = view.length ? view.map(p => `<tr class="patient-row" data-id="${escapeHtml(p.patient_id)}" tabindex="0" aria-label="Open ${escapeHtml(p.patient_name)} patient detail"><td><a class="name-link" href="${detailUrl(p.patient_id)}">${escapeHtml(p.patient_name)}</a><div class="patient-id">${escapeHtml(p.patient_id)}</div></td><td class="cancer-label">${escapeHtml(p.cancer_type)}</td><td>${formatDob(p.dob)}</td><td class="drug-label">${escapeHtml(p.drug_name)}</td><td><span class="auth-badge ${p.authorization_required==='Yes'?'yes':'no'}">${escapeHtml(p.authorization_required)}</span></td><td class="view-arrow">→</td></tr>`).join('') : '<tr><td class="empty-state" colspan="6">No patients found. Try a different search or filter.</td></tr>';
+    $('#patientBody').innerHTML = view.length ? view.map(p => `<tr class="patient-row" data-id="${escapeHtml(p.patient_id)}" tabindex="0" aria-label="Open ${escapeHtml(p.patient_name)} patient detail"><td><a class="name-link" href="${detailUrl(p.patient_id)}">${escapeHtml(p.patient_name)}</a><div class="patient-id">${escapeHtml(p.patient_id)}</div></td><td class="cancer-label">${escapeHtml(p.cancer_type)}</td><td>${formatDob(p.dob)}</td><td class="drug-label">${escapeHtml(p.drug_name)}</td><td class="appt-date">${formatAppt(p.appointment_date)}</td><td><span class="auth-badge ${p.authorization_required==='Yes'?'yes':'no'}">${escapeHtml(p.authorization_required)}</span></td><td class="view-arrow">→</td></tr>`).join('') : '<tr><td class="empty-state" colspan="7">No patients found. Try a different search or filter.</td></tr>';
     const start = r.length ? (state.page-1)*state.pageSize+1:0;
     const end = Math.min(r.length,state.page*state.pageSize);
     $('#resultsText').textContent = `Showing ${start}–${end} of ${r.length} records`;
@@ -30,6 +33,7 @@
   function reset(){state.page=1;render()}
   $('#searchInput').addEventListener('input',e=>{state.search=e.target.value.trim();reset()});
   $('#filterCancer').addEventListener('change',e=>{state.cancer=e.target.value;reset()});
+  $('#filterAppt').addEventListener('change',e=>{state.appt=e.target.value;reset()});
   $('#filterAuth').addEventListener('change',e=>{state.auth=e.target.value;reset()});
   $('#prevPage').addEventListener('click',()=>{state.page--;render()});
   $('#nextPage').addEventListener('click',()=>{state.page++;render()});
@@ -46,6 +50,7 @@
     const unique=[...new Set(state.records.map(x=>x.cancer_type))].sort();
     $('#statTypes').textContent=unique.length;
     const select=$('#filterCancer'); unique.forEach(c=>{const option=document.createElement('option');option.value=c;option.textContent=c;select.appendChild(option)});
+    const apptSelect=$('#filterAppt'); [...new Set(state.records.map(x=>x.appointment_date).filter(Boolean))].sort().forEach(d=>{const option=document.createElement('option');option.value=d;option.textContent=formatAppt(d);apptSelect.appendChild(option)});
     render();
-  }).catch(err=>{$('#patientBody').innerHTML='<tr><td class="empty-state" colspan="6">Unable to load patient data. Please use a local web server or GitHub Pages rather than opening the HTML file directly.</td></tr>';$('#resultsText').textContent=err.message;});
+  }).catch(err=>{$('#patientBody').innerHTML='<tr><td class="empty-state" colspan="7">Unable to load patient data. Please use a local web server or GitHub Pages rather than opening the HTML file directly.</td></tr>';$('#resultsText').textContent=err.message;});
 })();

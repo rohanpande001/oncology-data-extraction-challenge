@@ -4,6 +4,7 @@
   "cancer_type": "Breast Cancer",
   "dob": "1957-01-01",
   "drug_name": "Trastuzumab",
+  "appointment_date": "2026-12-01",
   "authorization_required": "Yes",
   "last_updated": "2026-11-21T09:30:00Z",
   "mrn": "DEMO-MRN-580001",

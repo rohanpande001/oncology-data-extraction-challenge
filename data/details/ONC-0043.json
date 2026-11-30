@@ -4,6 +4,7 @@
   "cancer_type": "Pancreatic Cancer",
   "dob": "1957-07-04",
   "drug_name": "Nab-paclitaxel",
+  "appointment_date": "2026-12-16",
   "authorization_required": "No",
   "last_updated": "2026-11-28T09:30:00Z",
   "mrn": "DEMO-MRN-580043",

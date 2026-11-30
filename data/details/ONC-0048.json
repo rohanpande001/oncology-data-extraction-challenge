@@ -4,6 +4,7 @@
   "cancer_type": "Non-Hodgkin Lymphoma",
   "dob": "1992-10-05",
   "drug_name": "Rituximab",
+  "appointment_date": "2026-12-03",
   "authorization_required": "Yes",
   "last_updated": "2026-11-29T05:30:00Z",
   "mrn": "DEMO-MRN-580048",
