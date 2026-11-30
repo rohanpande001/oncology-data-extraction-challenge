@@ -4,6 +4,7 @@
   "cancer_type": "Prostate Cancer",
   "dob": "1964-10-21",
   "drug_name": "Leuprolide",
+  "appointment_date": "2026-12-07",
   "authorization_required": "Yes",
   "last_updated": "2026-11-24T13:30:00Z",
   "mrn": "DEMO-MRN-580020",

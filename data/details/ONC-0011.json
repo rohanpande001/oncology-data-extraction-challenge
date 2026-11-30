@@ -4,6 +4,7 @@
   "cancer_type": "Non-Small Cell Lung Cancer",
   "dob": "1985-07-03",
   "drug_name": "Carboplatin",
+  "appointment_date": "2026-12-09",
   "authorization_required": "Yes",
   "last_updated": "2026-11-23T01:30:00Z",
   "mrn": "DEMO-MRN-580011",

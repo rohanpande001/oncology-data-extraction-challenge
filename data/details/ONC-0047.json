@@ -4,6 +4,7 @@
   "cancer_type": "Melanoma",
   "dob": "1985-07-21",
   "drug_name": "Ipilimumab",
+  "appointment_date": "2026-12-01",
   "authorization_required": "No",
   "last_updated": "2026-11-29T01:30:00Z",
   "mrn": "DEMO-MRN-580047",

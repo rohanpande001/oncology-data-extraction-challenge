@@ -4,6 +4,7 @@
   "cancer_type": "Ovarian Cancer",
   "dob": "1957-01-19",
   "drug_name": "Paclitaxel",
+  "appointment_date": "2026-12-01",
   "authorization_required": "No",
   "last_updated": "2026-11-27T09:30:00Z",
   "mrn": "DEMO-MRN-580037",

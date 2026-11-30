@@ -20,7 +20,7 @@ No build step or external API key is necessary. The paths use relative URLs so p
 
 ## What candidates experience
 
-- A 48-record patient table with search, filters, sorting, pagination and clickable rows
+- A 48-record patient table (20 per page, 3 pages) with search, filters, sorting, pagination and clickable rows, including an appointment date column
 - Each detail page reveals payer, plan, MRN, diagnosis code, planned DOS, authorization status and authorization number where available
 - Table summary is fetched in the browser; each detail is fetched separately. Candidates can discover the data request strategy using browser developer tools.
 - Some fields are null by design. Display names can repeat; IDs are unique.
@@ -30,7 +30,7 @@ No build step or external API key is necessary. The paths use relative URLs so p
 - `index.html`: searchable, paginated patient list
 - `patient.html?id=ONC-0001`: patient details
 - `assets/styles.css`, `assets/app.js`, `assets/patient.js`: frontend
-- `data/patients.json`: list data (only summary fields)
+- `data/patients.json`: list data (only summary fields, including `appointment_date`)
 - `data/details/ONC-0001.json`: detail data per patient
 - `assessment/PROBLEM_STATEMENT.md`: 60-minute prompt
 - `assessment/CANDIDATE_TASKS.md`: test tasks

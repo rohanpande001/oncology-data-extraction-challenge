@@ -4,6 +4,7 @@
   "cancer_type": "Non-Small Cell Lung Cancer",
   "dob": "1985-07-24",
   "drug_name": "Pemetrexed",
+  "appointment_date": "2026-12-02",
   "authorization_required": "Yes",
   "last_updated": "2026-11-27T01:30:00Z",
   "mrn": "DEMO-MRN-580035",

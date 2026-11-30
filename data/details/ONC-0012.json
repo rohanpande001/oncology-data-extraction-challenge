@@ -4,6 +4,7 @@
   "cancer_type": "Pancreatic Cancer",
   "dob": "1992-10-14",
   "drug_name": "Gemcitabine",
+  "appointment_date": "2026-12-12",
   "authorization_required": "Yes",
   "last_updated": "2026-11-23T05:30:00Z",
   "mrn": "DEMO-MRN-580012",

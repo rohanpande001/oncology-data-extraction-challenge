@@ -4,6 +4,7 @@
   "cancer_type": "Melanoma",
   "dob": "1971-01-08",
   "drug_name": "Pembrolizumab",
+  "appointment_date": "2026-12-05",
   "authorization_required": "Yes",
   "last_updated": "2026-11-22T17:30:00Z",
   "mrn": "DEMO-MRN-580009",

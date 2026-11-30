@@ -18,7 +18,7 @@
       ${section('▤','Patient information',[
         field('Patient ID',p.patient_id),field('Medical record number',p.mrn),field('Full name',p.patient_name),field('Date of birth',p.dob),field('Cancer type',p.cancer_type),field('Diagnosis code',p.diagnosis_code)].join(''))}
       ${section('◈','Treatment details',[
-        field('Medication / drug',p.drug_name),field('Planned date of service',p.planned_dos),field('Treating provider',p.treating_provider),field('Location',p.clinic)].join(''))}
+        field('Medication / drug',p.drug_name),field('Planned date of service',p.planned_dos),field('Appointment date',p.appointment_date),field('Treating provider',p.treating_provider),field('Location',p.clinic)].join(''))}
       ${section('▣','Insurance information',[
         field('Primary payer',p.primary_payer),field('Plan name',p.plan_name),field('Member ID',p.member_id),field('Authorization required',p.authorization_required)].join(''))}
       ${section('✓','Authorization details',[

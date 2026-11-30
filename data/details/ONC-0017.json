@@ -4,6 +4,7 @@
   "cancer_type": "Non-Hodgkin Lymphoma",
   "dob": "1985-01-15",
   "drug_name": "Bendamustine",
+  "appointment_date": "2026-12-02",
   "authorization_required": "Yes",
   "last_updated": "2026-11-24T01:30:00Z",
   "mrn": "DEMO-MRN-580017",

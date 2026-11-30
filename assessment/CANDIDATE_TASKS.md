@@ -4,7 +4,7 @@ Use the assessment website. Treat all patient records as synthetic. Do not alter
 
 ## Task A — complete roster
 Build a reusable skill and produce a CSV or spreadsheet containing **every patient**. Required columns:
-`patient_id, patient_name, dob, cancer_type, drug_name, authorization_required, primary_payer, authorization_status, authorization_number, planned_dos, source_url`.
+`patient_id, patient_name, dob, cancer_type, drug_name, authorization_required, primary_payer, authorization_status, authorization_number, planned_dos, appointment_date, source_url`.
 Read the table and visit detail views as needed. Do not invent missing values.
 
 ## Task B — authorization queue
