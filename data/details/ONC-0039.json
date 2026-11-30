@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0039",
+  "patient_name": "Tanvi Khan",
+  "cancer_type": "Acute Myeloid Leukemia",
+  "dob": "1971-07-14",
+  "drug_name": "Venetoclax",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-27T17:30:00Z",
+  "mrn": "DEMO-MRN-580039",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Ethan Malik",
+  "primary_payer": "Evergreen Assurance",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900495",
+  "diagnosis_code": "C92.00",
+  "planned_dos": "2027-01-26",
+  "authorization_status": "Expired",
+  "authorization_number": "PA-26-43786",
+  "authorization_valid_until": "2027-03-10",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

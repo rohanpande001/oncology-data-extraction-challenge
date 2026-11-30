@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0024",
+  "patient_name": "Rahul Shah",
+  "cancer_type": "Non-Hodgkin Lymphoma",
+  "dob": "1992-10-11",
+  "drug_name": "Rituximab",
+  "authorization_required": "No",
+  "last_updated": "2026-11-25T05:30:00Z",
+  "mrn": "DEMO-MRN-580024",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Ethan Malik",
+  "primary_payer": "Evergreen Assurance",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900300",
+  "diagnosis_code": "C85.90",
+  "planned_dos": "2026-12-12",
+  "authorization_status": "Not Required",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

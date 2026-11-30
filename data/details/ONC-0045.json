@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0045",
+  "patient_name": "Ayesha Chopra",
+  "cancer_type": "Colorectal Cancer",
+  "dob": "1971-01-26",
+  "drug_name": "Cetuximab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-28T17:30:00Z",
+  "mrn": "DEMO-MRN-580045",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900573",
+  "diagnosis_code": "C18.9",
+  "planned_dos": "2026-12-14",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-44068",
+  "authorization_valid_until": "2027-03-22",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

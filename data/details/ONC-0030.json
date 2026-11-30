@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0030",
+  "patient_name": "Zoya Desai",
+  "cancer_type": "Ovarian Cancer",
+  "dob": "1992-04-23",
+  "drug_name": "Paclitaxel",
+  "authorization_required": "No",
+  "last_updated": "2026-11-26T05:30:00Z",
+  "mrn": "DEMO-MRN-580030",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Essential HMO",
+  "member_id": "SYN-MEM-900378",
+  "diagnosis_code": "C56.9",
+  "planned_dos": "2026-12-30",
+  "authorization_status": "Not Required",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

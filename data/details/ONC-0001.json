@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0001",
+  "patient_name": "Aarav Rao",
+  "cancer_type": "Breast Cancer",
+  "dob": "1957-01-01",
+  "drug_name": "Trastuzumab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-21T09:30:00Z",
+  "mrn": "DEMO-MRN-580001",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900001",
+  "diagnosis_code": "C50.919",
+  "planned_dos": "2026-12-04",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-42000",
+  "authorization_valid_until": "2027-03-04",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

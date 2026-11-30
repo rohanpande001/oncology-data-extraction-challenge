@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0005",
+  "patient_name": "Rohan Nair",
+  "cancer_type": "Pancreatic Cancer",
+  "dob": "1985-01-18",
+  "drug_name": "Gemcitabine",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-22T01:30:00Z",
+  "mrn": "DEMO-MRN-580005",
+  "clinic": "Northstar Oncology • Mumbai",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900053",
+  "diagnosis_code": "C25.9",
+  "planned_dos": "2026-12-16",
+  "authorization_status": "Denied",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

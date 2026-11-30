@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0043",
+  "patient_name": "Siddharth Iyer",
+  "cancer_type": "Pancreatic Cancer",
+  "dob": "1957-07-04",
+  "drug_name": "Nab-paclitaxel",
+  "authorization_required": "No",
+  "last_updated": "2026-11-28T09:30:00Z",
+  "mrn": "DEMO-MRN-580043",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Arjun Rao",
+  "primary_payer": "Harbor Mutual",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900547",
+  "diagnosis_code": "C25.9",
+  "planned_dos": "2026-12-08",
+  "authorization_status": "Not Required",
+  "authorization_number": null,
+  "authorization_valid_until": null,
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

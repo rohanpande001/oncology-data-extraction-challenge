@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0006",
+  "patient_name": "Ananya Desai",
+  "cancer_type": "Ovarian Cancer",
+  "dob": "1992-04-02",
+  "drug_name": "Paclitaxel",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-22T05:30:00Z",
+  "mrn": "DEMO-MRN-580006",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Essential HMO",
+  "member_id": "SYN-MEM-900066",
+  "diagnosis_code": "C56.9",
+  "planned_dos": "2026-12-19",
+  "authorization_status": "Expired",
+  "authorization_number": "PA-26-42235",
+  "authorization_valid_until": "2027-03-14",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

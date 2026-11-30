@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0011",
+  "patient_name": "Dev Kapoor",
+  "cancer_type": "Non-Small Cell Lung Cancer",
+  "dob": "1985-07-03",
+  "drug_name": "Carboplatin",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-23T01:30:00Z",
+  "mrn": "DEMO-MRN-580011",
+  "clinic": "Northstar Oncology • Mumbai",
+  "treating_provider": "Dr. Maya Sen",
+  "primary_payer": "Crescent Health",
+  "plan_name": "Silver Plus",
+  "member_id": "SYN-MEM-900131",
+  "diagnosis_code": "C34.90",
+  "planned_dos": "2027-01-03",
+  "authorization_status": "Expired",
+  "authorization_number": "PA-26-42470",
+  "authorization_valid_until": "2027-03-24",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

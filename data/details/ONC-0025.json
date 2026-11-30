@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0025",
+  "patient_name": "Esha Rao",
+  "cancer_type": "Breast Cancer",
+  "dob": "1957-01-22",
+  "drug_name": "Capecitabine",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-25T09:30:00Z",
+  "mrn": "DEMO-MRN-580025",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Preferred PPO",
+  "member_id": "SYN-MEM-900313",
+  "diagnosis_code": "C50.919",
+  "planned_dos": "2026-12-15",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-43128",
+  "authorization_valid_until": "2027-03-17",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0040",
+  "patient_name": "Shreya Menon",
+  "cancer_type": "Melanoma",
+  "dob": "1978-10-25",
+  "drug_name": "Ipilimumab",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-27T21:30:00Z",
+  "mrn": "DEMO-MRN-580040",
+  "clinic": "Northstar Oncology • Bengaluru",
+  "treating_provider": "Dr. Olivia Chen",
+  "primary_payer": "Solstice Care",
+  "plan_name": "Choice Network",
+  "member_id": "SYN-MEM-900508",
+  "diagnosis_code": "C43.9",
+  "planned_dos": "2027-01-29",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-43833",
+  "authorization_valid_until": "2027-03-12",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

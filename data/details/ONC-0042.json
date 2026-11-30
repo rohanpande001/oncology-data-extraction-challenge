@@ -1,0 +1,22 @@
+{
+  "patient_id": "ONC-0042",
+  "patient_name": "Nisha Sharma",
+  "cancer_type": "Non-Small Cell Lung Cancer",
+  "dob": "1992-04-20",
+  "drug_name": "Pemetrexed",
+  "authorization_required": "Yes",
+  "last_updated": "2026-11-28T05:30:00Z",
+  "mrn": "DEMO-MRN-580042",
+  "clinic": "Northstar Oncology • Delhi",
+  "treating_provider": "Dr. Leena Bose",
+  "primary_payer": "Pioneer Health Plan",
+  "plan_name": "Essential HMO",
+  "member_id": "SYN-MEM-900534",
+  "diagnosis_code": "C34.90",
+  "planned_dos": "2026-12-05",
+  "authorization_status": "Approved",
+  "authorization_number": "PA-26-43927",
+  "authorization_valid_until": "2027-03-16",
+  "record_notes": "Synthetic record created for agent skill assessment.",
+  "is_demo": true
+}

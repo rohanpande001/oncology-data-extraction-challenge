@@ -1,0 +1,439 @@
+{
+  "dataset": "Northstar Oncology Synthetic Patient Registry",
+  "version": "2026-11-30",
+  "total": 48,
+  "patients": [
+    {
+      "patient_id": "ONC-0001",
+      "patient_name": "Aarav Rao",
+      "cancer_type": "Breast Cancer",
+      "dob": "1957-01-01",
+      "drug_name": "Trastuzumab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-21T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0002",
+      "patient_name": "Diya Singh",
+      "cancer_type": "Multiple Myeloma",
+      "dob": "1964-04-12",
+      "drug_name": "Lenalidomide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-21T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0003",
+      "patient_name": "Kabir Jain",
+      "cancer_type": "Prostate Cancer",
+      "dob": "1971-07-23",
+      "drug_name": "Leuprolide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-21T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0004",
+      "patient_name": "Meera Mehta",
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "dob": "1978-10-07",
+      "drug_name": "Carboplatin",
+      "authorization_required": "No",
+      "last_updated": "2026-11-21T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0005",
+      "patient_name": "Rohan Nair",
+      "cancer_type": "Pancreatic Cancer",
+      "dob": "1985-01-18",
+      "drug_name": "Gemcitabine",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-22T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0006",
+      "patient_name": "Ananya Desai",
+      "cancer_type": "Ovarian Cancer",
+      "dob": "1992-04-02",
+      "drug_name": "Paclitaxel",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-22T05:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0007",
+      "patient_name": "Ishaan Banerjee",
+      "cancer_type": "Colorectal Cancer",
+      "dob": "1957-07-13",
+      "drug_name": "Oxaliplatin",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-22T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0008",
+      "patient_name": "Kavya Joshi",
+      "cancer_type": "Acute Myeloid Leukemia",
+      "dob": "1964-10-24",
+      "drug_name": "Azacitidine",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-22T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0009",
+      "patient_name": "Arjun Verma",
+      "cancer_type": "Melanoma",
+      "dob": "1971-01-08",
+      "drug_name": "Pembrolizumab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-22T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0010",
+      "patient_name": "Sana Sethi",
+      "cancer_type": "Non-Hodgkin Lymphoma",
+      "dob": "1978-04-19",
+      "drug_name": "Bendamustine",
+      "authorization_required": "No",
+      "last_updated": "2026-11-22T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0011",
+      "patient_name": "Dev Kapoor",
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "dob": "1985-07-03",
+      "drug_name": "Carboplatin",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-23T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0012",
+      "patient_name": "Riya Das",
+      "cancer_type": "Pancreatic Cancer",
+      "dob": "1992-10-14",
+      "drug_name": "Gemcitabine",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-23T05:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0013",
+      "patient_name": "Nikhil Thomas",
+      "cancer_type": "Ovarian Cancer",
+      "dob": "1957-01-25",
+      "drug_name": "Paclitaxel",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-23T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0014",
+      "patient_name": "Priya Khanna",
+      "cancer_type": "Colorectal Cancer",
+      "dob": "1964-04-09",
+      "drug_name": "Oxaliplatin",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-23T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0015",
+      "patient_name": "Ritika Khan",
+      "cancer_type": "Acute Myeloid Leukemia",
+      "dob": "1971-07-20",
+      "drug_name": "Azacitidine",
+      "authorization_required": "No",
+      "last_updated": "2026-11-23T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0016",
+      "patient_name": "Aditya Menon",
+      "cancer_type": "Melanoma",
+      "dob": "1978-10-04",
+      "drug_name": "Ipilimumab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-23T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0017",
+      "patient_name": "Leena Malhotra",
+      "cancer_type": "Non-Hodgkin Lymphoma",
+      "dob": "1985-01-15",
+      "drug_name": "Bendamustine",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-24T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0018",
+      "patient_name": "Farhan Sharma",
+      "cancer_type": "Breast Cancer",
+      "dob": "1992-04-26",
+      "drug_name": "Capecitabine",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-24T05:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0019",
+      "patient_name": "Neha Iyer",
+      "cancer_type": "Multiple Myeloma",
+      "dob": "1957-07-10",
+      "drug_name": "Lenalidomide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-24T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0020",
+      "patient_name": "Vikram Bose",
+      "cancer_type": "Prostate Cancer",
+      "dob": "1964-10-21",
+      "drug_name": "Leuprolide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-24T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0021",
+      "patient_name": "Sanya Chopra",
+      "cancer_type": "Colorectal Cancer",
+      "dob": "1971-01-05",
+      "drug_name": "Oxaliplatin",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-24T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0022",
+      "patient_name": "Varun Patel",
+      "cancer_type": "Acute Myeloid Leukemia",
+      "dob": "1978-04-16",
+      "drug_name": "Azacitidine",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-24T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0023",
+      "patient_name": "Tara Gupta",
+      "cancer_type": "Melanoma",
+      "dob": "1985-07-27",
+      "drug_name": "Ipilimumab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-25T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0024",
+      "patient_name": "Rahul Shah",
+      "cancer_type": "Non-Hodgkin Lymphoma",
+      "dob": "1992-10-11",
+      "drug_name": "Rituximab",
+      "authorization_required": "No",
+      "last_updated": "2026-11-25T05:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0025",
+      "patient_name": "Esha Rao",
+      "cancer_type": "Breast Cancer",
+      "dob": "1957-01-22",
+      "drug_name": "Capecitabine",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-25T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0026",
+      "patient_name": "Kiran Singh",
+      "cancer_type": "Multiple Myeloma",
+      "dob": "1964-04-06",
+      "drug_name": "Lenalidomide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-25T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0027",
+      "patient_name": "Mira Jain",
+      "cancer_type": "Prostate Cancer",
+      "dob": "1971-07-17",
+      "drug_name": "Leuprolide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-25T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0028",
+      "patient_name": "Nitin Mehta",
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "dob": "1978-10-01",
+      "drug_name": "Pemetrexed",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-25T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0029",
+      "patient_name": "Aditi Nair",
+      "cancer_type": "Pancreatic Cancer",
+      "dob": "1985-01-12",
+      "drug_name": "Nab-paclitaxel",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-26T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0030",
+      "patient_name": "Zoya Desai",
+      "cancer_type": "Ovarian Cancer",
+      "dob": "1992-04-23",
+      "drug_name": "Paclitaxel",
+      "authorization_required": "No",
+      "last_updated": "2026-11-26T05:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0031",
+      "patient_name": "Reyansh Banerjee",
+      "cancer_type": "Non-Hodgkin Lymphoma",
+      "dob": "1957-07-07",
+      "drug_name": "Rituximab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-26T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0032",
+      "patient_name": "Naina Joshi",
+      "cancer_type": "Breast Cancer",
+      "dob": "1964-10-18",
+      "drug_name": "Pertuzumab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-26T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0033",
+      "patient_name": "Samir Verma",
+      "cancer_type": "Multiple Myeloma",
+      "dob": "1971-01-02",
+      "drug_name": "Lenalidomide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-26T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0034",
+      "patient_name": "Pooja Sethi",
+      "cancer_type": "Prostate Cancer",
+      "dob": "1978-04-13",
+      "drug_name": "Leuprolide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-26T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0035",
+      "patient_name": "Jai Kapoor",
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "dob": "1985-07-24",
+      "drug_name": "Pemetrexed",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-27T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0036",
+      "patient_name": "Ira Das",
+      "cancer_type": "Pancreatic Cancer",
+      "dob": "1992-10-08",
+      "drug_name": "Nab-paclitaxel",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-27T05:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0037",
+      "patient_name": "Maya Thomas",
+      "cancer_type": "Ovarian Cancer",
+      "dob": "1957-01-19",
+      "drug_name": "Paclitaxel",
+      "authorization_required": "No",
+      "last_updated": "2026-11-27T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0038",
+      "patient_name": "Kavya Joshi",
+      "cancer_type": "Colorectal Cancer",
+      "dob": "1964-04-03",
+      "drug_name": "Cetuximab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-27T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0039",
+      "patient_name": "Tanvi Khan",
+      "cancer_type": "Acute Myeloid Leukemia",
+      "dob": "1971-07-14",
+      "drug_name": "Venetoclax",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-27T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0040",
+      "patient_name": "Shreya Menon",
+      "cancer_type": "Melanoma",
+      "dob": "1978-10-25",
+      "drug_name": "Ipilimumab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-27T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0041",
+      "patient_name": "Om Malhotra",
+      "cancer_type": "Prostate Cancer",
+      "dob": "1985-01-09",
+      "drug_name": "Leuprolide",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-28T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0042",
+      "patient_name": "Nisha Sharma",
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "dob": "1992-04-20",
+      "drug_name": "Pemetrexed",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-28T05:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0043",
+      "patient_name": "Siddharth Iyer",
+      "cancer_type": "Pancreatic Cancer",
+      "dob": "1957-07-04",
+      "drug_name": "Nab-paclitaxel",
+      "authorization_required": "No",
+      "last_updated": "2026-11-28T09:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0044",
+      "patient_name": "Tanish Bose",
+      "cancer_type": "Ovarian Cancer",
+      "dob": "1964-10-15",
+      "drug_name": "Paclitaxel",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-28T13:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0045",
+      "patient_name": "Ayesha Chopra",
+      "cancer_type": "Colorectal Cancer",
+      "dob": "1971-01-26",
+      "drug_name": "Cetuximab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-28T17:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0046",
+      "patient_name": "Akash Patel",
+      "cancer_type": "Acute Myeloid Leukemia",
+      "dob": "1978-04-10",
+      "drug_name": "Venetoclax",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-28T21:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0047",
+      "patient_name": "Avni Gupta",
+      "cancer_type": "Melanoma",
+      "dob": "1985-07-21",
+      "drug_name": "Ipilimumab",
+      "authorization_required": "No",
+      "last_updated": "2026-11-29T01:30:00Z"
+    },
+    {
+      "patient_id": "ONC-0048",
+      "patient_name": "Vivaan Shah",
+      "cancer_type": "Non-Hodgkin Lymphoma",
+      "dob": "1992-10-05",
+      "drug_name": "Rituximab",
+      "authorization_required": "Yes",
+      "last_updated": "2026-11-29T05:30:00Z"
+    }
+  ]
+}
